@@ -336,6 +336,26 @@ AI の回答に名前が出るかを、毎月同じ質問で確かめる。ChatG
 - 分かったこと: 「UTM 付き QR を無料で作るツール」という、このサイトの差別化の軸そのものの質問では、日本語で名前が挙がる。周辺の質問（計測の方法、有効期限、保存形式）では挙がらない。英語ではまだ存在感がない。
 - 測り方の学び: Perplexity はログアウトのままだと数問で回答を止める。次回からは、日本語 5 問を先に聞き、英語は Google の AI による概要と ChatGPT で測る。
 
+### 2026-12-14（2 回目。予定の 12-10 から 4 日遅れた）
+
+| 質問 | Perplexity（ログアウト） | Google の AI による概要 | ChatGPT（検索オン） |
+|---|---|---|---|
+| 日本語 1（UTM 付き QR のツール） | 言及あり。最初の候補として「QR Code Create」と qr-create.jp。ほかに QRCrack | 言及あり。4 件の候補の 1 番目に QR Code Create。引用の 1 番目も qr-create.jp。通常の結果でも 1 位。ほかに、のびのび色、QR TOOL、マッハーツール | 未実施 |
+| 日本語 2（チラシごとの計測） | 測れなかった。2 問目で「サインアップして、もう一度リクエストしてください。」とだけ返る | 言及なし。引用はミラクシード、post-in、QR・可変印刷ラボ、ライフワンズソリューションズなど | 未実施 |
+| 日本語 3（登録不要・透かしなし） | 測れなかった（同上） | 言及なし。挙がったのは QRのススメ、QRKit、QRCode GEN、MamePress | 未実施 |
+| 日本語 4（有効期限） | 測れなかった（同上） | 言及なし。挙がったのは QRのススメ、QR Code Generator、Canva | 未実施 |
+| 日本語 5（SVG・PDF で保存） | 測れなかった（同上） | 言及なし。挙がったのは ToolNeko（印刷用QRコード作成）、QRtor、Fotify、Kleap、first-ch、temototool、Canva | 未実施 |
+| 英語 1（UTM 対応の無料ツール） | 未実施 | 言及なし。挙がったのは Strativera、SEOS、Social Catnip、Bitly | 言及なし。挙がったのは Bedrock、FlyB、Heights |
+| 英語 2（チラシの計測を GA4 で） | 未実施 | 言及なし。引用は Bitly、Analytics Mania、Loves Data など | 言及なし。手順の説明だけで、ツールは Google の Campaign URL Builder |
+| 英語 3（登録不要・透かしなし） | 未実施 | 言及なし。挙がったのは QRCode Monkey、QR Code Banana、GuestCam、Hovercode | 言及なし。挙がったのは QR Code Monkey、UseQR、GoQR.me、OneQR |
+| 英語 4（有効期限） | 未実施 | 言及なし。挙がったのは Adobe Express、Canva、QR Code Monkey | 言及なし。引用は UseQR など |
+| 英語 5（ロゴ入りで SVG・PDF） | 未実施 | 言及なし。挙がったのは QRCode Monkey、Canva、GenQRCode | 言及なし。挙がったのは QRtor、KoloQR、QRCodeStyled、Scanmodo |
+
+- 聞き方: Perplexity と ChatGPT は、質問を URL に入れて新しい会話で聞いた。ChatGPT はログインを求めずに 5 問すべてに答えた。Google の検索結果には「パーソナライズなしで試す」のリンクが出ていた。ブラウザの Google アカウントの影響が残っているかもしれない。
+- 分かったこと: 前回と同じく、名前が挙がったのは日本語 1 だけだった。今回は Google の AI による概要でも、候補の 1 番目に挙がった。周辺の質問（計測の方法、登録不要、有効期限、保存形式）と英語では、どの AI でも名前が挙がらない。
+- 誤りの有無: 日本語 1 の説明（会員登録が不要、UTM を付けられる、PNG・SVG・PDF で保存できる）は、どれも画面の仕様と合っていた。
+- 測り方の学び: Perplexity のログアウトの状態で答えが返るのは 1 問だけになった（前回は数問）。次回から Perplexity では日本語 1 だけを聞く。日本語 2〜5 は Google の AI による概要で測り、英語は Google の AI による概要と ChatGPT で測る。
+
 ## 5. 開発の進め方で得た学び（集客の施策を実装するとき）
 - 記事の文言を変える施策は、`npm run build` のあとに `npm test` を流す。ビルド成果物を検査するテスト（staticOutput）は、成果物がないと飛ばされる。E4 ではテストを先に流したため、更新日の不一致を見逃し、E5a で見つけて直した。
 - 記事に更新日（updated）を足すと、sitemap の lastmod、article:modified_time、BlogPosting の dateModified が変わる。古い日付を固定した既存テストが落ちるので、同じ作業で直す。
